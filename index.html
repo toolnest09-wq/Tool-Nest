@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi Tool-Nest | All-in-One Online Tools</title>
+    <style>
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #1E1E2F;
+            color: #EAEAEA;
+            line-height: 1.6;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #2B2D42;
+            padding: 1.5rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #FFD700;
+            margin-bottom: 0.5rem;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            color: #EAEAEA;
+            opacity: 0.8;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        /* Tools Grid */
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+
+        /* Tool Card Styles */
+        .tool-card {
+            background-color: #3A3D5B;
+            border-radius: 10px;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(255, 215, 0, 0.2);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .tool-card:hover {
+            background-color: #FFD700;
+            color: #1E1E2F;
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(255, 215, 0, 0.3);
+        }
+
+        .tool-card h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: inherit;
+        }
+
+        .tool-card p {
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+            color: inherit;
+        }
+
+        /* Button Styles */
+        .tool-button {
+            background-color: #FFD700;
+            color: #1E1E2F;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            align-self: flex-start;
+        }
+
+        .tool-card:hover .tool-button {
+            background-color: #E6C200;
+        }
+
+        .tool-button:hover {
+            background-color: #E6C200;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2B2D42;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 3rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .tools-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .tagline {
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            main {
+                padding: 0 1rem;
+            }
+            
+            .tool-card {
+                padding: 1rem;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Multi Tool-Nest</h1>
+            <p class="tagline">All your essential online tools in one place</p>
+        </div>
+    </header>
+
+    <main>
+        <div class="tools-grid">
+            <!-- Image Tools -->
+            <div class="tool-card">
+                <h2>Image Converter</h2>
+                <p>Convert images between different formats like JPG, PNG, WEBP, and more with just a few clicks.</p>
+                <button class="tool-button" onclick="redirectToTool('Image Converter')">Use Tool</button>
+            </div>
+
+            <div class="tool-card">
+                <h2>Image Compressor</h2>
+                <p>Reduce image file sizes without compromising quality to optimize your website performance.</p>
+                <button class="tool-button" onclick="redirectToTool('Image Compressor')">Use Tool</button>
+            </div>
+
+            <div class="tool-card">
+                <h2>Image Crop</h2>
+                <p>Crop and resize your images to the perfect dimensions for social media, websites, or documents.</p>
+                <button class="tool-button" onclick="redirectToTool('Image Crop')">Use Tool</button>
+            </div>
+
+            <!-- Video Tools -->
+            <div class="tool-card">
+                <h2>Video Converter</h2>
+                <p>Convert videos between different formats like MP4, AVI, MOV, and more with high quality output.</p>
+                <button class="tool-button" onclick="redirectToTool('Video Converter')">Use Tool</button>
+            </div>
+
+            <div class="tool-card">
+                <h2>YouTube Thumbnail Downloader</h2>
+                <p>Download high-quality thumbnails from any YouTube video with just the video URL.</p>
+                <button class="tool-button" onclick="redirectToTool('YouTube Thumbnail Downloader')">Use Tool</button>
+            </div>
+
+            <div class="tool-card">
+                <h2>YouTube Video Downloader</h2>
+                <p>Download YouTube videos in various formats and quality options for offline viewing.</p>
+                <button class="tool-button" onclick="redirectToTool('YouTube Video Downloader')">Use Tool</button>
+            </div>
+
+            <!-- Calculator Tools -->
+            <div class="tool-card">
+                <h2>Age Calculator</h2>
+                <p>Calculate your exact age in years, months, and days based on your birth date.</p>
+                <button class="tool-button" onclick="redirectToTool('Age Calculator')">Use Tool</button>
+            </div>
+
+            <div class="tool-card">
+                <h2>EMI Calculator</h2>
+                <p>Calculate your Equated Monthly Installments for loans with detailed breakdown of principal and interest.</p>
+                <button class="tool-button" onclick="redirectToTool('EMI Calculator')">Use Tool</button>
+            </div>
+
+            <div class="tool-card">
+                <h2>SIP Calculator</h2>
+                <p>Plan your investments with our Systematic Investment Plan calculator to estimate returns.</p>
+                <button class="tool-button" onclick="redirectToTool('SIP Calculator')">Use Tool</button>
+            </div>
+
+            <!-- Other Tools -->
+            <div class="tool-card">
+                <h2>QR Code Generator</h2>
+                <p>Create custom QR codes for URLs, text, contact information, and more with various styling options.</p>
+                <button class="tool-button" onclick="redirectToTool('QR Code Generator')">Use Tool</button>
+            </div>
+
+            <div class="tool-card">
+                <h2>Audio Trim</h2>
+                <p>Trim and edit audio files online without any software installation. Cut, fade, and adjust your audio clips.</p>
+                <button class="tool-button" onclick="redirectToTool('Audio Trim')">Use Tool</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Multi Tool-Nest. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function redirectToTool(toolName) {
+            alert(`Redirecting to ${toolName}`);
+            // In a real implementation, this would navigate to the actual tool page
+            // window.location.href = `/${toolName.toLowerCase().replace(/\s+/g, '-')}`;
+        }
+    </script>
+</body>
+</html>
